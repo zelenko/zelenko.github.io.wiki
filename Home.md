@@ -5,3 +5,4 @@
 # Go
 * http://exercism.io/languages/go/about
 * https://awesome-go.com/
+* https://github.com/miguellgt/books/tree/master/go
